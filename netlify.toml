@@ -1,0 +1,6 @@
+# Netlify configuration file
+
+[build]
+  # The command to build your site (leave blank for static sites)
+  command = ""
+  publish = "build"
